@@ -1,16 +1,18 @@
 # BISmark Package and Repository Policies
 
-First, some nomenclature: `$repo` might correspond to a URL like
+### Nomenclature
+
+`$repo` refers to the base URL for a release repository, such as 
 https://downloads.projectbismark.net/quirm/release/ar71xx.
 
-## Experiments managed by `bismark-experiment-manager`
+## Experiments managed by bismark-experiment-manager
 
 * Experiments mangaged by BEM can be marked as 'required' in the
   `$repo/experiments/Experiments` file. `bismark-active` is the only experiment
   that will be marked as required for automatic installation, though we reserve
   the right to mark other experiment packages as required in future.
 
-## Packages automatically updated by `bismark-updater`
+## Packages automatically updated by bismark-updater
 
 * For a given release, the `$repo/updates/` repository will initially be empty,
   and all packages associated with that release that are not experiments will
