@@ -34,7 +34,7 @@
   Doing Your Own Build, _Dave Taht_
 * **13:00** Lunch
 * **14:30** Breakout Groups (see [[here|Summer Camp 2011/Tutorials]])
-* **17:30** Application Brainstorm
+* **17:30** [[Application Brainstorm|Summer Camp 2011/App Brainstorm]]
 
 ### Thursday, July 14
 
@@ -42,15 +42,17 @@
   Cross Compiling, _Dave Taht_
 * **13:00** Lunch
 * **15:00** HoBBIT Brainstorm, _Walter de Donato_
-* **15:45** Measurements Brainstorm, _Nick Feamster_
+* **15:45** [[Measurements Brainstorm|
+  Summer Camp 2011/Measurement Brainstorm]], _Nick Feamster_
 * **16:30** Logo, Architecture & Deployment Brainstorm, _Nick Feamster_
 * **17:00** Feedback/lessons learned/post-mortem
 
 ### Friday, July 15
 
-* **10:05** [[Lab Setup|Summer Camp 2011/Tutorials]] _Dave Taht_
+* **10:05** [[Lab Setup|Summer Camp 2011/Tutorials]], _Dave Taht_
 * **13:00** Lunch
-* **16:00** Next Steps for Bismark _Nick Feamster_
+* **16:00** [[Next Steps for Bismark|Summer Camp 2011/Next Steps]],
+  _Nick Feamster_
 
 ## Discussion Topics
 
