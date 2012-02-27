@@ -1,4 +1,4 @@
-# BISmark Summer Camp 2011: Agenda and Initial Information
+# BISmark Summer Camp 2011
 
 ## Location
 
