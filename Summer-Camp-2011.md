@@ -12,8 +12,8 @@
 ### Monday, July 11
 
 * **10:00** Introduction, _Nick Feamster_
-* **10:05** Tutorial Day 1: Get a Router, Get Infrastructure in Place,
-  Build CeroWRT, _Dave Taht_
+* **10:05** [[Tutorial Day 1|Summer Camp 2011/Tutorials]]:
+  Get a Router, Get Infrastructure in Place, Build CeroWRT, _Dave Taht_
 * **13:00** Lunch
 * **14:30** Bismark Brainstorm, _Srikanth Sundaresan_
 * **15:30** OpenFlow/OpenWRT Brainstorm, _Yiannis Yiakoumis_
@@ -21,21 +21,25 @@
 
 ### Tuesday, July 12
 
-* **10:05** Tutorial Day 2: Building Bismark on the Build Server, _Dave Taht_
+* **10:05** [[Tutorial Day 2|Summer Camp 2011/Tutorials]]:
+  Building Bismark on the Build Server, _Dave Taht_
 * **13:00** Lunch
-* **14:30** Applications Brainstorm, _Nick Feamster_
+* **14:30** [[Applications Brainstorm|Summer Camp 2011/App Brainstorm]],
+  _Nick Feamster_
 
 
 ### Wednesday, July 13
 
-* **10:05** Tutorial Day 3: Doing Your Own Build, _Dave Taht_
+* **10:05** [[Tutorial Day 3|Summer Camp 2011/Tutorials]]:
+  Doing Your Own Build, _Dave Taht_
 * **13:00** Lunch
-* **14:30** Breakout Groups (see below)
+* **14:30** Breakout Groups (see [[here|Summer Camp 2011/Tutorials]])
 * **17:30** Application Brainstorm
 
 ### Thursday, July 14
 
-* **10:05** Tutorial Day 4: Cross Compiling, _Dave Taht_
+* **10:05** [[Tutorial Day 4|Summer Camp 2011/Tutorials]]:
+  Cross Compiling, _Dave Taht_
 * **13:00** Lunch
 * **15:00** HoBBIT Brainstorm, _Walter de Donato_
 * **15:45** Measurements Brainstorm, _Nick Feamster_
@@ -44,7 +48,7 @@
 
 ### Friday, July 15
 
-* **10:05** Lab Setup _Dave Taht_
+* **10:05** [[Lab Setup|Summer Camp 2011/Tutorials]] _Dave Taht_
 * **13:00** Lunch
 * **16:00** Next Steps for Bismark _Nick Feamster_
 
