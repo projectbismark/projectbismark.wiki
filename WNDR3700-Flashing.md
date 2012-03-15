@@ -90,6 +90,7 @@ preferable.
    router if desired. The router should restart upon a successful upgrade. Be
    patient -- do not power off or restart the router. Wait until the router
    reboots and the power LED turns from flashing green to solid green.
+
 7. Configure the ethernet port on your machine to obtain an IP address via
    DHCP.
 8. Point your Web browser at http://192.168.142.1. You should see a "Welcome to
