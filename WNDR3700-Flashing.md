@@ -4,7 +4,8 @@ This page provides instructions for installing the BISmark firmware on the Netge
 
 BISmark currently supports the Netgear WNDR3700**v2** only. We hope to support
 the WNDR3800 in our upcoming build, and other Openwrt-capable routers
-eventually.
+eventually. We unfortunately don't support the WNDR3700(v1) as it may not have
+sufficient flash memory capacity.
 
 ## Selecting the appropriate firmware image
 
