@@ -1,6 +1,6 @@
 # Netgear WNDR3700 flashing
 
-## Supported hardware
+### Supported hardware
 
 BISmark currently supports the Netgear WNDR3700**v2** only. We hope to support
 the WNDR3800 in our upcoming build, and other Openwrt-capable routers
@@ -55,7 +55,7 @@ flashing green to solid green.
    upgrade was successful.
 3. Proceed to "Setting up your BISmark router" below.
 
-### Low-level firmware installation using `tftp`/tftp-hpa
+### Low-level firmware installation using tftp (tftp-hpa package)
 
 This approach will allow you to recover a router that seems to be
 "[bricked](http://en.wikipedia.org/wiki/Brick_(electronics)". For a router that
@@ -83,13 +83,13 @@ preferable.
    put <image_file_path>
    ```
 
-   A successful tftp will simply return no message, a failed one will
-   eventually time out and indicate so with an error message. **Waiting at
-   least 5 minutes is essential**. After the tftp succeeds you can disconnect
-   the network cable with no issues, and you can proceed to flash another
-   router if desired. The router should restart upon a successful upgrade. Be
-   patient -- do not power off or restart the router. Wait until the router
-   reboots and the power LED turns from flashing green to solid green.
+A successful tftp will simply return no message, a failed one will eventually
+time out and indicate so with an error message. **Waiting at least 5 minutes is
+essential**. After the tftp succeeds you can disconnect the network cable with
+no issues, and you can proceed to flash another router if desired. The router
+should restart upon a successful upgrade. Be patient -- do not power off or
+restart the router. Wait until the router reboots and the power LED turns from
+flashing green to solid green.
 
 7. Configure the ethernet port on your machine to obtain an IP address via
    DHCP.
