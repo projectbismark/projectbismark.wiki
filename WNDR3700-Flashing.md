@@ -68,14 +68,14 @@ preferable.
    subnet mask 255.255.255.0.
     * Mac OS X users: use the Network pane in System Preferences.
     * Linux/Unix users: use Network Manager, ip, ifconfig, etc.
-2. Connect port 1 on the router to the ethernet port (make sure you connect to
-   the router's ethernet port 1, not its WAN port)
+2. Connect port 1 on the router to your computer's ethernet port (make sure
+   you connect to the router's ethernet port 1, not its WAN port)
 3. Hold down the recessed "restore factory settings" button on the bottom of
    the router with a paperclip or similar instrument.
 4. Turn on the router. The power LED will turn solid amber, flash amber, turn
    solid green, and then flash green. This takes over a minute.
-5. Release "restore factory settings" button.
-6. Open terminal on mac and type the following commands to flash the router
+5. Release the "restore factory settings" button.
+6. Open a terminal and type the following commands to flash the router:
 
    ```
    $ tftp 192.168.1.1
@@ -83,7 +83,7 @@ preferable.
    put <image_file_path>
    ```
 
-A successful tftp will simply return no message, a failed one will eventually
+A successful tftp will simply return no message; a failed one will eventually
 time out and indicate so with an error message. **Waiting at least 5 minutes is
 essential**. After the tftp succeeds you can disconnect the network cable with
 no issues, and you can proceed to flash another router if desired. The router
