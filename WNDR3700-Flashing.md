@@ -58,7 +58,7 @@ flashing green to solid green.
 ### Low-level firmware installation using tftp (tftp-hpa package)
 
 This approach will allow you to recover a router that seems to be
-"[bricked](http://en.wikipedia.org/wiki/Brick_(electronics))". For a router that
+"[bricked](http://en.wikipedia.org/wiki/Brick_(electronics\))". For a router that
 already has Openwrt or BISmark on it, the
 [sysupgrade](http://wiki.openwrt.org/doc/howto/generic.sysupgrade) approach is
 preferable.
