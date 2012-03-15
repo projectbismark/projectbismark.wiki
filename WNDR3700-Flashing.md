@@ -1,0 +1,100 @@
+# Netgear WNDR3700 flashing
+
+## Supported hardware
+
+BISmark currently supports the Netgear WNDR3700**v2** only. We hope to support
+the WNDR3800 in our upcoming build, and other Openwrt-capable routers
+eventually.
+
+## Selecting the appropriate firmware image
+
+Download the appropriate image file for your router, considering the following
+notes:
+* Use the image for the appropriate **hardware version** of your router.
+  Consult the label on the back of the router (i.e. WNDR3700 **v2**) to
+  determine the hardware version of your device. The WNDR3700 (with no 'v') is
+  considered **v1**.
+* If you are flashing from the Netgear web interface or using the instructions
+  below, use a **-factory** image.
+* If you are upgrading an existing Openwrt/BISmark installation using the
+  `sysupgrade` utility, use a **-sysupgrade** image.
+* Select a **-squashfs** image unless you know you have a reason to use JFFS.
+
+All images for the current release can be found at
+http://mirrors.projectbismark.net/klatch/final/ar71xx/.
+
+If you are flashing a Netgear router with the Netgear factory firmware, you
+almost certainly want to use the following image:
+http://mirrors.projectbismark.net/klatch/final/ar71xx/openwrt-ar71xx-generic-wndr3700v2-squashfs-factory.img
+
+## Installing the firmware image
+
+### Replacing the Netgear factory firmware
+
+If your WNDR3700v2 still has the Netgear firmware on it, you can easily replace
+it using the Netgear web-based interface:
+
+0. Connect to one of the router LAN ports with an ethernet cable.
+1. Access the router's management interface by navigating to
+   http://www.routerlogin.net using a web browser.
+2. Click on "Maintenance", and then select "Router Upgrade".
+3. Click on the "Browse" or "Choose File" button and select the firmware image
+   you downloaded above (i.e.
+   openwrt-ar71xx-generic-wndr3700v2-squashfs-factory.img)
+4. Click "Upload".
+
+The router will begin updating its firmware. Be patient -- do not power off or
+restart the router. Wait until the router reboots and the power LED turns from
+flashing green to solid green.
+
+1. Configure the ethernet port on your machine to obtain an IP address via
+   DHCP.
+2. Point your Web browser at http://192.168.142.1. You should see a "Welcome to
+   your BISmark home router" start page. This indicates that the firmware
+   upgrade was successful.
+3. Proceed to "Setting up your BISmark router" below.
+
+### Low-level firmware installation using `tftp`/tftp-hpa
+
+This approach will allow you to recover a router that seems to be
+"[bricked](http://en.wikipedia.org/wiki/Brick_(electronics)". For a router that
+already has Openwrt or BISmark on it, the
+[sysupgrade](http://wiki.openwrt.org/doc/howto/generic.sysupgrade) approach is
+preferable.
+
+0. Turn off the router using the power switch on the rear of the device.
+1. Configure an ethernet port on your machine with the address 192.168.1.2 and
+   subnet mask 255.255.255.0.
+    * Mac OS X users: use the Network pane in System Preferences.
+    * Linux/Unix users: use Network Manager, ip, ifconfig, etc.
+2. Connect port 1 on the router to the ethernet port (make sure you connect to
+   the router's ethernet port 1, not its WAN port)
+3. Hold down the recessed "restore factory settings" button on the bottom of
+   the router with a paperclip or similar instrument.
+4. Turn on the router. The power LED will turn solid amber, flash amber, turn
+   solid green, and then flash green. This takes over a minute.
+5. Release "restore factory settings" button.
+6. Open terminal on mac and type the following commands to flash the router
+   ```
+   $ tftp 192.168.1.1
+   binary
+   put <image_file_path>
+   ```
+   A successful tftp will simply return no message, a failed one will
+   eventually time out and indicate so with an error message. **Waiting at
+   least 5 minutes is essential**. After the tftp succeeds you can disconnect
+   the network cable with no issues, and you can proceed to flash another
+   router if desired. The router should restart upon a successful upgrade. Be
+   patient -- do not power off or restart the router. Wait until the router
+   reboots and the power LED turns from flashing green to solid green.
+7. Configure the ethernet port on your machine to obtain an IP address via
+   DHCP.
+8. Point your Web browser at http://192.168.142.1. You should see a "Welcome to
+   your BISmark home router" start page. This indicates that the firmware
+   upgrade was successful.
+9. Proceed to "Setting up your BISmark router" below.
+
+## Setting up your BISmark router
+
+You can proceed to log into and configure your router by following the
+instructions at http://projectbismark.net/participant/quickstart/
