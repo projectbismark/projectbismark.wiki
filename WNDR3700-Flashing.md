@@ -10,6 +10,7 @@ eventually.
 
 Download the appropriate image file for your router, considering the following
 notes:
+
 * Use the image for the appropriate **hardware version** of your router.
   Consult the label on the back of the router (i.e. WNDR3700 **v2**) to
   determine the hardware version of your device. The WNDR3700 (with no 'v') is
@@ -75,11 +76,13 @@ preferable.
    solid green, and then flash green. This takes over a minute.
 5. Release "restore factory settings" button.
 6. Open terminal on mac and type the following commands to flash the router
+
    ```
    $ tftp 192.168.1.1
    binary
    put <image_file_path>
    ```
+
    A successful tftp will simply return no message, a failed one will
    eventually time out and indicate so with an error message. **Waiting at
    least 5 minutes is essential**. After the tftp succeeds you can disconnect
