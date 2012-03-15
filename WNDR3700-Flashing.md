@@ -102,3 +102,7 @@ flashing green to solid green.
 
 You can proceed to log into and configure your router by following the
 instructions at http://projectbismark.net/participant/quickstart/
+
+Please be aware that the current version of the BISmark firmware has some
+known issues that we are working on fixing. Read about these issues at
+http://projectbismark.net/participant/known_issues/
