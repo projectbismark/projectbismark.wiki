@@ -1,6 +1,6 @@
 # Netgear WNDR3700 flashing
 
-### Supported hardware
+## Supported hardware
 
 BISmark currently supports the Netgear WNDR3700**v2** only. We hope to support
 the WNDR3800 in our upcoming build, and other Openwrt-capable routers
