@@ -16,11 +16,11 @@ notes:
   Consult the label on the back of the router (i.e. WNDR3700 **v2**) to
   determine the hardware version of your device. The WNDR3700 (with no 'v') is
   considered **v1**.
+* Select a **-squashfs** image unless you know you have a reason to use JFFS.
 * If you are flashing from the Netgear web interface or using the instructions
   below, use a **-factory** image.
 * If you are upgrading an existing Openwrt/BISmark installation using the
   `sysupgrade` utility, use a **-sysupgrade** image.
-* Select a **-squashfs** image unless you know you have a reason to use JFFS.
 
 All images for the current release can be found at
 http://mirrors.projectbismark.net/klatch/final/ar71xx/.
