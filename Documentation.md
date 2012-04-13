@@ -1,0 +1,3 @@
+If you want help getting started with your BISmark your router, start with our quickstart doc here: [http://projectbismark.net/participant/quickstart/](http://projectbismark.net/participant/quickstart/).
+
+If you're looking for more detailed information on specific topics, check out the Openwrt configuration recipes and HOWTOs at [http://wiki.openwrt.org/doc/start](http://wiki.openwrt.org/doc/start).
