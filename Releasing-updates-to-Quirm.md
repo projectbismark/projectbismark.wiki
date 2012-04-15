@@ -2,7 +2,7 @@ This page explains how to build and distribute package updates to routers runnin
 
 # Branches and tags
 
-We released Quirm on April 9, 2012. To enable reproducible builds, we tagged or branched the many of the bismark repositories:
+We released Quirm on April 9, 2012. To enable reproducible builds, we tagged or branched many of the bismark repositories:
 
 * `bismark-openwrt-overlay` and `bismark-packages` have new branches `2012-04-09-quirm`.
 * `bismark-data-transmit`, `bmlua`, `luci-bismark`, `openflow-ucap` have tags `2012-04-04-quirm`. (These tags were unchanged from a prior release candidate.)
