@@ -106,4 +106,4 @@ Please be aware that the current version of the BISmark firmware has some
 known issues that we are working on fixing. Read about these issues at
 http://projectbismark.net/participant/known_issues/
 
-Finally, we want to keep in touch with people who install the BISmark firmware. Please sign up here, and enter the MAC address of your router in the "Notes and Special Instructions" section down at the bottom of the page: https://docs.google.com/spreadsheet/viewform?formkey=dGRxbFNzYy1pSGxkT2xUeEtqMndHekE6MA#gid=0
+Finally, we want to keep in touch with people who install the BISmark firmware. [Please sign up here](https://docs.google.com/spreadsheet/viewform?formkey=dGRxbFNzYy1pSGxkT2xUeEtqMndHekE6MA#gid=0), and enter the MAC address of your router in the "Notes and Special Instructions" section down at the bottom of the page.
