@@ -16,6 +16,6 @@ The latest release of BISmark is quirm. To upgrade from klatch, please follow th
 #Things to be careful about
 * Flashing the router takes time. So please do not do it unless you have at least 30 minutes of spare time, in case something bad happens.
 * In cases where networking settings have been changed drastically, saving the settings don't work as expected. In such cases, we recommend you do a clean upgrade. 
-* If the router upgrade fails for some reason and the router fails to come up, you may have to do a low-level install [WNDR3700 Flashing]
+* If the router upgrade fails for some reason and the router fails to come up, you may have to do a [[ low-level install |WNDR3700 Flashing]]
 
  
