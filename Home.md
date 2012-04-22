@@ -1,1 +1,3 @@
-### WNDR3700/3800 firmware and flashing instructions: [[Click here|WNDR3700 Flashing]]
+### WNDR3700/3800 firmware and flashing instructions: 
+* [[Upgrading from the default Netgear image|WNDR3700 Flashing]]
+* [[Upgrading from the "klatch" BISmark release |WNDR3700 Upgrading]]
