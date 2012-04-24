@@ -16,6 +16,8 @@ Download the appropriate image file for your model of router:
 
 ## Installing the firmware image
 
+**Before proceeding, please let us know that you're installing the BISmark firmware by signing up at http://goo.gl/bxBB0. This will allow us to contact you regarding updates, etc.** Please include the MAC address on the bottom of your router in the "Notes or special instructions" section.
+
 ### Replacing the Netgear factory firmware
 
 If your WNDR3700v2 still has the Netgear firmware on it, you can easily replace
