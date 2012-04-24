@@ -1,5 +1,3 @@
-# WNDR3700/WNDR3800 firmware installation
-
 This page provides instructions for installing the BISmark firmware on the Netgear N600 home router, model number [WNDR3700v2] (http://support.netgear.com/app/products/model/a_id/17703) and [WNDR3800] (http://support.netgear.com/app/products/model/a_id/18163).
 
 ## Supported hardware
