@@ -1,31 +1,18 @@
 This page provides instructions for installing the BISmark firmware on the Netgear N600 home router, model number [WNDR3700v2] (http://support.netgear.com/app/products/model/a_id/17703) and [WNDR3800] (http://support.netgear.com/app/products/model/a_id/18163).
 
+**Already running BISmark?** If you already have BISmark installed on your router, please follow the instructions at this link to upgrade your router instead: [[Upgrading to Quirm]].
+
 ## Supported hardware
 
 BISmark currently supports the Netgear WNDR3700v2 and the WNDR 3800 only. We hope to support
 other Openwrt-capable routers eventually. We unfortunately don't support the WNDR3700(v1) as it may not have
 sufficient flash memory capacity.
 
-## Selecting the appropriate firmware image
+## Downloading the firmware image
 
-Download the appropriate image file for your router, considering the following
-notes:
-
-* Use the image for the appropriate **hardware version** of your router.
-  Consult the label on the back of the router (i.e. WNDR3700 **v2**) to
-  determine the hardware version of your device. The WNDR3700 (with no 'v') is
-  considered **v1**.
-* Select a **-squashfs** image.
-* If you are flashing from the Netgear web interface or using the instructions
-  below, use a **-factory** image.
-* If you are upgrading an existing Openwrt/BISmark installation using the
-  `sysupgrade` utility, use a **-sysupgrade** image.
-
-All images for the current release can be found [here](http://mirrors.projectbismark.net/quirm/).
-
-If you are flashing a Netgear router with the Netgear factory firmware, you
-almost certainly want to use this [image]
-(http://mirrors.projectbismark.net/quirm/ar71xx/openwrt-bismark-quirm-ar71xx-wndr3700v2-squashfs-factory.img).
+Download the appropriate image file for your model of router:
+* [Netgear WNDR3700v2](http://downloads.projectbismark.net/quirm/ar71xx/openwrt-bismark-quirm-ar71xx-wndr3700v2-squashfs-factory.img)
+* [Netgear WNDR3800](http://downloads.projectbismark.net/quirm/ar71xx/openwrt-bismark-quirm-ar71xx-wndr3800-squashfs-factory.img)
 
 ## Installing the firmware image
 
