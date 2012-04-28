@@ -14,12 +14,10 @@ release.
 ## How to upgrade to the new BISmark firmare release ('quirm')
 
 There are two approaches to upgrading your router with the latest BISmark
-firmware:
+firmware (both are described in more detail below):
 
 1. The upgrade can be performed remotely by the BISmark team
 2. You can perform the upgrade yourself
-
-Both of these options are described in more detail below.
 
 Please note that upgrading the router takes time and will require some
 reconfiguration afterward. **Please do not begin the upgrade process unless you
