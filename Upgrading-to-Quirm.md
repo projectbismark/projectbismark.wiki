@@ -21,8 +21,8 @@ firmware:
 
 Both of these options are described in more detail below.
 
-**Please note that upgrading the router takes time and may require some
-reconfiguration afterward. Please do not begin the upgrade process unless you
+Please note that upgrading the router takes time and will require some
+reconfiguration afterward. **Please do not begin the upgrade process unless you
 have at least 30 minutes of spare time.**
 
 ### Remote upgrade by the BISmark team
@@ -52,18 +52,9 @@ instructions:
 3. Click on the "System" tab and then click on "Flash Firmware".
 4. Click on the "Choose File" or "Browse" button and select the file you
    downloaded in step 1.
-5. If you want to retain your wireless/network configuration settings, ensure
-   that the "Keep configuration files" box is checked. If you prefer a clean
-   install, clear this checkbox.
-	* **Warning:** clearing this checkbox will delete all the saved settings on
-	  your router.
-	* **Note:** Significant changes to network configuration may not be
-	  properly retained if the "Keep configuration files" box is checked. If
-	  you have reconfigured your network more significanlty than changing the
-	  wireless network name and password, we recommend you make notes of your
-	  custom router configurations before proceeding, and then uncheck the
-	  "Keep configuration files" checkbox to perform a clean install. You will
-	  need to reconfigure your router once the upgrade is complete.
+5. Clear the "Keep configuration files" checkbox.
+	* **Warning:** this will delete all the saved settings on your router.
+          Be sure you're ready to reconfigure your router afterwards
 6. Click on the "Upload Image" button. This will begin the upgrade process. Do
    not interrupt the upgrade process.
 7. Wait least 10 minutes for the upgrade process to finish. The router LEDs
@@ -75,6 +66,25 @@ instructions:
    LEDs are not lit on the front panel) on startup, press the wireless button
    on the router. If this does not help, reboot the router and the radios will
    power up.
+10. Reconfigure your router. 
+
+    1. Start by visiting http://myrouter.projectbismark.net. You can access the 
+       router configuration page by clicking the "Configure your router" link.
+       The default username and password are:
+
+       Username: `root`
+
+       Password: `bismark123`
+
+    2. **You should change this password as soon as is practical** by navigating
+       to "System" > "Administration" in the configuration application.
+
+    3. You should also change the passwords on the wireless network. **Remember to
+       change passwords on both the 2.4 GHz and 5 GHz radio interfaces** ("radio0"
+       and "radio1" under "Network" > "Wifi" in the configuration application).
+
+    4. After making any configuration changes, **be sure to click "Save & Apply" at
+       the bottom of the screen to ensure your changes take effect.**
 
 The router upgrade process is generally reliable. However, if the router
 upgrade fails for some reason and you can no longer access the router, you will
