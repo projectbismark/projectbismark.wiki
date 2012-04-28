@@ -19,9 +19,9 @@ firmware (both are described in more detail below):
 1. The upgrade can be performed remotely by the BISmark team
 2. You can perform the upgrade yourself
 
-Please note that upgrading the router takes time and will require some
-reconfiguration afterward. **Please do not begin the upgrade process unless you
-have at least 30 minutes of spare time.**
+Please note that upgrading the router takes time and **will require **
+**reconfiguring your settings afterward**. **Please do not begin the upgrade process unless you
+have at least 30 minutes of spare time.** If you would like to upgrade and keep your settings, please let us know at bismark-core@projectbismark.net and we'll gladly schedule a remote upgrade for you.
 
 ### Remote upgrade by the BISmark team
 
@@ -52,7 +52,7 @@ instructions:
    downloaded in step 1.
 5. Clear the "Keep configuration files" checkbox.
 	* **Warning:** this will delete all the saved settings on your router.
-          Be sure you're ready to reconfigure your router afterwards
+          Be sure you're ready to reconfigure your router afterwards. If you do not want to lose your settings, stop now. Please contact us at bismark-core@projectbismark.net and we'll schedule a remote upgrade for you.
 6. Click on the "Upload Image" button. This will begin the upgrade process. Do
    not interrupt the upgrade process.
 7. Wait least 10 minutes for the upgrade process to finish. The router LEDs
