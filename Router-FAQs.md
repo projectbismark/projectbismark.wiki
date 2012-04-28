@@ -15,14 +15,20 @@ A: The pins on the front page of networkdashboard.org are currently populated by
 A: The current firmware release is **'quirm'**, which can be verified using one of the following methods:
 
 * **Check the `/etc/issue` file:** Log into the router via ssh and look at `/etc/issue`. If it exists, it is a 'quirm' or later router. If it does not, it is a 'klatch' or 'capetown' router.
-* **Check the kernel version:** Go to your router's web page (192.168.142.1 by default), click on the "Configure your Router" link, and log in with your credentials. Navigate to the "Status" section, and check the list below to determine your firmware version:
+* **Check the kernel version:** Go to your router's web page -- the kernel version is on the landing page:
+
+    * quirm: http://192.168.142.1 by default, click on the "Configure your Router" link, and log in with your credentials.
+    * klatch: http://192.168.142.1 by default, click on the "Configure your Router" link, and log in with your credentials.
+    * capetown: http://192.168.42.1:81 and log in with your credentials.
+
+    Confirm your router's firmware release version by checking the kernel version against the following list:
 
     * capetown: 2.6.37.6
     * klatch: 2.6.39.4
     * quirm: 2.6.32.27
 
 * **Have an old router?**
-    * If you have a 'klatch' router, you can upgrade it by following the instructions here: https://github.com/projectbismark/projectbismark/wiki/Upgrading-to-Quirm
+    * If you have a 'klatch' or 'capetown' router, you can upgrade it by following the instructions here: https://github.com/projectbismark/projectbismark/wiki/Upgrading-to-Quirm
 
 **Q: Does it matter if I set the timezone and hostname?**
 
