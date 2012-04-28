@@ -1,3 +1,9 @@
 ### WNDR3700/3800 firmware and flashing instructions: 
 * [[Installing BISmark on a factory-fresh Netgear router|BISmark firmware installation]]
 * [[Upgrading a current ('klatch') BISmark router to the new BISmark release ('quirm')|Upgrading to Quirm]]
+
+### Project BISmark Documentation: 
+* Quickstart guide (contains default paswords): http://projectbismark.net/participant/quickstart/
+* Important notices about BISmark: http://projectbismark.net/participant/notices/
+* BISmark known issues: http://projectbismark.net/participant/known_issues/
+* BISmark privacy statement: http://projectbismark.net/participant/privacy/
