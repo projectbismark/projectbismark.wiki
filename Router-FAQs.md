@@ -32,7 +32,7 @@ A: The current firmware release is **'quirm'**, which can be verified using one 
 
 **Q: Does it matter if I set the timezone and hostname?**
 
-A: The device sets its' time via NTP and uses UTC time everywhere, so time zone will not affect BISmark measurements. The hostname automatically defaults to the string "OW"+the router's LAN mac address (i.e. "OW0123456789AB") but it may be changed as desired.
+A: The device sets its time via NTP and uses UTC time everywhere, so time zone will not affect BISmark measurements. The hostname automatically defaults to the string "OW"+the router's LAN mac address (i.e. "OW0123456789AB") but it may be changed as desired.
 
 **Q: Is it okay to place the BISMark AP behind another AP/router if I just want to use it for measurement?**
 
