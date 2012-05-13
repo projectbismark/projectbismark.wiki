@@ -43,6 +43,8 @@ flashing green to solid green.
    upgrade was successful.
 3. Proceed to "Setting up your BISmark router" below.
 
+<a name="lowlevel" />
+
 ### Low-level firmware installation using tftp (tftp-hpa package)
 
 This approach will allow you to recover a router that seems to be
