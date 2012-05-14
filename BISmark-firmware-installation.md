@@ -47,7 +47,7 @@ flashing green to solid green.
 
 ### Low-level firmware installation using tftp (tftp-hpa package)
 
-*Video instructions available here: http://www.youtube.com/watch?v=YGcos20zk24*
+*Video instructions available here: http://www.youtube.com/watch?v=vIFZL5j4aok*
 
 This approach will allow you to recover a router that seems to be
 "[bricked](http://en.wikipedia.org/wiki/Brick_(electronics\))". For a router that
