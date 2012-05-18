@@ -50,7 +50,7 @@ instructions:
 3. Click on the "System" tab and then click on "Flash Firmware".
 4. Click on the "Choose File" or "Browse" button and select the file you
    downloaded in step 1.
-5. Clear the "Keep configuration files" checkbox.
+5. **Clear** the "Keep configuration files" checkbox.
 	* **Warning:** this will delete all the saved settings on your router.
           Be sure you're ready to reconfigure your router afterwards. If you do not want to lose your settings, stop now. Please contact us at bismark-core@projectbismark.net and we'll schedule a remote upgrade for you.
 6. Click on the "Upload Image" button. This will begin the upgrade process. Do
