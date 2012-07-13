@@ -8,3 +8,4 @@
 * BISmark known issues: http://projectbismark.net/participant/known_issues/
 * BISmark privacy statement: http://projectbismark.net/participant/privacy/
 * BISmark router FAQs: [[Router FAQs]]
+* uCap FAQs: [[uCap FAQs]]
