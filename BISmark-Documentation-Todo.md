@@ -16,4 +16,6 @@
 * implementation
     * bdmd
     * support/etc. scripts
+    * status checking scripts
     * cron jobs
+    * database design
