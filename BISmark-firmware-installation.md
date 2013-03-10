@@ -11,8 +11,8 @@ sufficient flash memory capacity.
 ## Downloading the firmware image
 
 Download the appropriate image file for your model of router:
-* [Netgear WNDR3700v2](http://downloads.projectbismark.net/quirm/ar71xx/openwrt-bismark-quirm-ar71xx-wndr3700v2-squashfs-factory.img)
-* [Netgear WNDR3800](http://downloads.projectbismark.net/quirm/ar71xx/openwrt-bismark-quirm-ar71xx-wndr3800-squashfs-factory.img)
+* [Netgear WNDR3700v2](http://downloads.projectbismark.net/quirm2/ar71xx/openwrt-bismark-quirm2-ar71xx-wndr3700v2-squashfs-factory.img)
+* [Netgear WNDR3800](http://downloads.projectbismark.net/quirm2/ar71xx/openwrt-bismark-quirm2-ar71xx-wndr3800-squashfs-factory.img)
 
 ## Installing the firmware image
 
