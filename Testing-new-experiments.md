@@ -2,6 +2,9 @@
 1. Run the package on a router in the lab for at least a week.
 1. Run in a few friendly homes for at least a week.
 1. Do you install cron jobs?
+1. Does your package bin run as a daemon or periodically?
+  * If periodic, what's the upper bound on one run duration? Do you take care of overlapping instances?
+  * If daemon, what's the upper bound on CPU/memory usage? What about memory leaks?
 1. Does your package clean up after itself when removed?
 1. Compute the much data the tool will upload. You might find http://sites.gtnoise.net/~sburnett/bismark-status/uploads.html useful.
   * How much data does your tool upload in normal usage?
