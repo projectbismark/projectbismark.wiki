@@ -5,7 +5,7 @@
 1. Does your package clean up after itself when removed?
 1. Compute the much data the tool will upload. You might find http://sites.gtnoise.net/~sburnett/bismark-status/uploads.html useful.
   * How much data does your tool upload in normal usage?
-  * How much data does your tool upload in the worst case scenario. **You must have a reasonable upper bound on data usage.** What's considered reasonable depends on the household and the number of active experiments, but generally uploading less than 5 MB per day is reasonable.
+  * How much data does your tool upload in the worst case scenario. **You must have a reasonable upper bound on data usage.** What's considered reasonable depends on the household and the number of active experiments, but generally uploading less than 5 MB per day is reasonable. More than 5 MB may still be reasonable, but could limit the set of experiments run on the router; we should talk.
 1. Compute how much auxiliary traffic the tool will upload:
   * in normal usage.
   * in the worst case scenario. You *must* have a reasonable upper bound.
