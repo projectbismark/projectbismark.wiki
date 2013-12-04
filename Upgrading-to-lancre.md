@@ -1,7 +1,7 @@
 This page explains how you can upgrade your current BISmark router running the
 'klatch' or 'quirm' firmware to the new BISmark firmware release, codenamed 'lancre'.
 
-### Is your BISmark router running the previous firmware release ('klatch' or 'quirm')?
+### Is your BISmark router running a previous firmware release ('klatch' or 'quirm')?
 
 If you received a BISmark router from Georgia Tech or flashed your own router
 with our firmware between September 2011 and Novermber 2013, then you are running
