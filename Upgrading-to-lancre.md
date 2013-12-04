@@ -42,7 +42,7 @@ instructions:
 1. Download one of the following images, depending on the model of the Netgear
    router running BISmark:
     * [Netgear WNDR3700v2](http://downloads.projectbismark.net/lancre/ar71xx/openwrt-bismark-lancre-ar71xx-generic-wndr3700v2-squashfs-sysupgrade.bin)
-    * [Netgear WNDR3800](http://downloads.projectbismark.net/quirm/ar71xx/openwrt-bismark-lancre-ar71xx-generic-wndr3800-squashfs-sysupgrade.bin)
+    * [Netgear WNDR3800](http://downloads.projectbismark.net/lancre/ar71xx/openwrt-bismark-lancre-ar71xx-generic-wndr3800-squashfs-sysupgrade.bin)
 2. Navigate to your BISmark router's web page (i.e. http://192.168.142.1),
    click on "Configure your Router", and log into the configuration
    application.
