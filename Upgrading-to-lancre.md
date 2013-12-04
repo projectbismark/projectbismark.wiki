@@ -1,5 +1,5 @@
 This page explains how you can upgrade your current BISmark router running the
-'klatch' or 'quirm' firmware to the new BISmark firmware release, codenamed 'quirm'.
+'klatch' or 'quirm' firmware to the new BISmark firmware release, codenamed 'lancre'.
 
 ### Is your BISmark router running the previous firmware release ('klatch' or 'quirm')?
 
@@ -41,8 +41,8 @@ instructions:
 
 1. Download one of the following images, depending on the model of the Netgear
    router running BISmark:
-    * [Netgear WNDR3700v2](http://downloads.projectbismark.net/lancre/ar71xx/openwrt-bismark-lancre-ar71xx-wndr3700v2-squashfs-sysupgrade.bin)
-    * [Netgear WNDR3800](http://downloads.projectbismark.net/quirm/ar71xx/openwrt-bismark-lancre-ar71xx-wndr3800-squashfs-sysupgrade.bin)
+    * [Netgear WNDR3700v2](http://downloads.projectbismark.net/lancre/ar71xx/openwrt-bismark-lancre-ar71xx-generic-wndr3700v2-squashfs-sysupgrade.bin)
+    * [Netgear WNDR3800](http://downloads.projectbismark.net/quirm/ar71xx/openwrt-bismark-lancre-ar71xx-generic-wndr3800-squashfs-sysupgrade.bin)
 2. Navigate to your BISmark router's web page (i.e. http://192.168.142.1),
    click on "Configure your Router", and log into the configuration
    application.
@@ -70,7 +70,7 @@ instructions:
    carefully to register your router with us. If your router needs to be configured
    to connect to the Internet first, please configure it (instructions for logging in
    are in step 11) and come back to this step. 
-   If you already have registered with us prviously you can sign in with your account,
+   If you already have registered with us previously you can sign in with your account,
    but please "Validate your Registration" after you sign in.
 10. Reconfigure your router. 
 
