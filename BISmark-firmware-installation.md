@@ -1,11 +1,11 @@
-This page provides instructions for installing the BISmark firmware on the Netgear N600 home router, model number [WNDR3700v2] (http://support.netgear.com/app/products/model/a_id/17703) and [WNDR3800] (http://support.netgear.com/app/products/model/a_id/18163).
+This page provides instructions for installing the BISmark firmware on the Netgear N600, model number [WNDR3700v2] (http://support.netgear.com/app/products/model/a_id/17703), [WNDR3800] (http://support.netgear.com/app/products/model/a_id/18163) and [WDR3600] (http://www.tp-link.us/products/details/?categoryid=2268&model=TL-WDR3600) TP-Link N600 home routers.
 
 **Already running BISmark?** If you already have BISmark installed on your router, please follow the instructions at this link to upgrade your router instead: [[Upgrading to lancre]].
 
 ## Supported hardware
 
-BISmark currently supports the Netgear WNDR3700v2 and the WNDR 3800 only. We hope to support
-other Openwrt-capable routers eventually. We unfortunately don't support the WNDR3700(v1) as it may not have
+BISmark currently supports the Netgear WNDR3700v2, WNDR3800  and TP-Link WDR3600v1 only. We hope to support
+other Openwrt-capable routers eventually. We unfortunately don't support the Netgear WNDR3700(v1) as it may not have
 sufficient flash memory capacity.
 
 ## Downloading the firmware image
@@ -13,10 +13,13 @@ sufficient flash memory capacity.
 Download the appropriate image file for your model of router:
 * [Netgear WNDR3700v2](http://downloads.projectbismark.net/lancre/ar71xx/openwrt-bismark-lancre-ar71xx-generic-wndr3700v2-squashfs-factory.img)
 * [Netgear WNDR3800](http://downloads.projectbismark.net/lancre/ar71xx/openwrt-bismark-lancre-ar71xx-generic-wndr3800-squashfs-factory.img)
+* [TP-Link WDR3600v1](http://downloads.projectbismark.net/lancre/ar71xx/openwrt-bismark-lancre-ar71xx-generic-tl-wdr3600-v1-squashfs-factory.bin)
 
 ## Installing the firmware image
 
 **Before proceeding, please let us know that you're installing the BISmark firmware by signing up at http://goo.gl/bxBB0. This will allow us to contact you regarding updates, etc.** Please include the MAC address on the bottom of your router in the "Notes or special instructions" section.
+
+## Netgear
 
 ### Replacing the Netgear factory firmware
 
@@ -29,7 +32,7 @@ it using the Netgear web-based interface:
 2. Click on "Maintenance", and then select "Router Upgrade".
 3. Click on the "Browse" or "Choose File" button and select the firmware image
    you downloaded above (i.e.
-   bismark-openwrt-quirm-ar71xx-wndr3700v2-squashfs-factory.img)
+   openwrt-bismark-lancre-ar71xx-generic-wndr3700v2-squashfs-factory.img)
 4. Click "Upload".
 
 The router will begin updating its firmware. Be patient -- do not power off or
@@ -89,6 +92,14 @@ flashing green to solid green.
    your BISmark home router" start page. This indicates that the firmware
    upgrade was successful.
 9. Proceed to "Setting up your BISmark router" below.
+
+## TP-Link
+
+### Replacing the TP-Link factory firmware
+
+TBD
+
+
 
 ## Setting up your BISmark router
 
