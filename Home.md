@@ -1,5 +1,5 @@
-### WNDR3700/3800 firmware and flashing instructions: 
-* [[Installing BISmark on a factory-fresh Netgear router|BISmark firmware installation]]
+### Netgear (WNDR3700/3800) and TP-Link (WDR3600)  firmware and flashing instructions: 
+* [[Installing BISmark on a factory-fresh Netgear/TP-Link router|BISmark firmware installation]]
 * [[Upgrading a 'klatch' or 'quirm' BISmark router to the new BISmark release ('lancre')|Upgrading to Lancre]]
 
 ### Project BISmark Documentation: 
