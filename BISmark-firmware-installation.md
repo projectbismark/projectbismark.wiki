@@ -29,11 +29,11 @@ it using the Netgear web-based interface:
 0. Connect to one of the router LAN ports with an ethernet cable.
 1. Access the router's management interface by navigating to
    http://www.routerlogin.net using a web browser.
-2. Click on "Maintenance", and then select "Router Upgrade".
+2. Click on "System Tools", and then select "Firmware Upgrade".
 3. Click on the "Browse" or "Choose File" button and select the firmware image
    you downloaded above (i.e.
-   openwrt-bismark-lancre-ar71xx-generic-wndr3700v2-squashfs-factory.img)
-4. Click "Upload".
+   openwrt-bismark-lancre-ar71xx-generic-tl-wdr3600-v1-squashfs-factory.bin)
+4. Click "Upgrade".
 
 The router will begin updating its firmware. Be patient -- do not power off or
 restart the router. Wait until the router reboots and the power LED turns from
@@ -97,7 +97,15 @@ flashing green to solid green.
 
 ### Replacing the TP-Link factory firmware
 
-TBD
+From the original TP-LInk factory firmware it's possible to install via web interface following these steps:
+
+0. Connect to one of the router LAN ports with an ethernet cable.
+1. Access the router's management interface (e.g. http://192.168.0.1).
+2. Click on "System Tools", and then select "Firmware Upgrade".
+3. Click on the "Browse" or "Choose File" button and select the firmware image
+   you downloaded above (i.e.
+   openwrt-bismark-lancre-ar71xx-generic-tl-wdr3600-v1-squashfs-factory.bin)
+4. Click "Upload".
 
 
 
