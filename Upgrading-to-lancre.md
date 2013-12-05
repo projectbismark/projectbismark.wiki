@@ -39,7 +39,7 @@ time.
 If you want to upgrade your BISmark router yourself, please follow these
 instructions:
 
-1. Download one of the following images, depending on the model of the Netgear
+1. Download one of the following images, depending on the model of the Netgear/TP-Link
    router running BISmark:
     * [Netgear WNDR3700v2](http://downloads.projectbismark.net/lancre/ar71xx/openwrt-bismark-lancre-ar71xx-generic-wndr3700v2-squashfs-sysupgrade.bin)
     * [Netgear WNDR3800](http://downloads.projectbismark.net/lancre/ar71xx/openwrt-bismark-lancre-ar71xx-generic-wndr3800-squashfs-sysupgrade.bin)
