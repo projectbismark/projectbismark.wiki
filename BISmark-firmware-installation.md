@@ -36,7 +36,7 @@ it using the Netgear web-based interface:
 
 The router will begin updating its firmware. Be patient -- do not power off or
 restart the router. Wait until the router reboots and the power LED turns from
-flashing green to solid green.
+flashing green to solid green. 
 
 1. Configure the ethernet port on your machine to obtain an IP address via
    DHCP.
@@ -101,10 +101,21 @@ From the original TP-LInk factory firmware it's possible to install via web inte
 0. Connect to one of the router LAN ports with an ethernet cable.
 1. Access the router's management interface (e.g. http://192.168.0.1).
 2. Click on "System Tools", and then select "Firmware Upgrade".
-3. Click on the "Browse" or "Choose File" button and select the firmware image
-   you downloaded above (i.e.
-   openwrt-bismark-lancre-ar71xx-generic-tl-wdr3600-v1-squashfs-factory.bin)
-4. Click "Upgrade".
+3. Download bismark firmware (i.e. openwrt-bismark-lancre-ar71xx-generic-tl-wdr3600-v1-squashfs-factory.bin)
+3. Rename the firmware file to a short name (e.g. firmware.bin)
+4. Click on the "Browse" or "Choose File" button and select the firmware image
+   you renamed above (i.e. firmware.bin)
+5. Click "Upgrade".
+
+The router will begin updating its firmware. Be patient -- do not power off or
+restart the router. Wait until the router reboots and start blinking the blue LAN LED.
+
+1. Configure the ethernet port on your machine to obtain an IP address via
+   DHCP.
+2. Point your Web browser at http://myrouter.projectbismark.net (or, if that fails, to http://192.168.142.1). You should see a "Welcome to
+   your BISmark home router" start page. This indicates that the firmware
+   upgrade was successful.
+3. Proceed to "Setting up your BISmark router" below.
 
 ## Setting up your BISmark router
 
