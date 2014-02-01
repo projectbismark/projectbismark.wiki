@@ -52,7 +52,7 @@ flashing green to solid green.
 *Video instructions available here: http://www.youtube.com/watch?v=vIFZL5j4aok*
 
 This approach will allow you to recover a router that seems to be
-"[bricked](http://en.wikipedia.org/wiki/Brick_(electronics\))". For a router that
+"[bricked](http://en.wikipedia.org/wiki/Brick_(electronics))". For a router that
 already has Openwrt or BISmark on it, the
 [sysupgrade](http://wiki.openwrt.org/doc/howto/generic.sysupgrade) approach is
 preferable.
@@ -119,7 +119,7 @@ restart the router. Wait until the router reboots and start blinking the blue LA
 
 ### Low-level firmware installation from safe-mode
 
-Bismark OpenWRT can be recovered from a "[bricked](http://en.wikipedia.org/wiki/Brick_(electronics\))" state. For that it's required to boot the router in safe-mode by repeatedly pressing and releasing the WPS button until the 'SYS' light (asterisk) start to blink fast. Please, **be double careful** proceeding with this method as you might damage the router and [advanced procedures] (http://wiki.openwrt.org/toh/tp-link/tl-wdr3600#installation) may be required to bring it back.
+Bismark OpenWRT can be recovered from a [bricked](http://en.wikipedia.org/wiki/Brick_(electronics)) state. For that it's required to boot the router in safe-mode by repeatedly pressing and releasing the WPS button until the 'SYS' light (asterisk) start to blink fast. Please, **be double careful** proceeding with this method as you might damage the router and [advanced procedures] (http://wiki.openwrt.org/toh/tp-link/tl-wdr3600#installation) may be required to bring it back.
 
 Once in safe mode, the device should respond at 192.168.1.1 address now and it's necessary to manually set your linux interface address in the 192.168.1.X network in order to communicate. You can telnet directly to the router while in safe-mode to be able to run the recover procedure as follows:
 
