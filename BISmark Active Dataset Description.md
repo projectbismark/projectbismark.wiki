@@ -56,7 +56,7 @@ XMLs may repeat avg values for min/max whenever these values are unavailable. Ze
 
 ### Download Throughput
 
-![](https://github.com/projectbismark/projectbismark) <br>
+![](https://raw.githubusercontent.com/projectbismark/projectbismark/master/archives/downloadtp.png) <br>
 Figure 1. Download Throughput <br>
 
 Download Throughput is the rate at which content is transferred from the Internet to your home, and is what most people mean when they talk about the "speed" of Internet access. BISmark performs two slightly different measurements to measure download throughput: 
@@ -75,7 +75,7 @@ Below a typical entry for a Download throughput xml entry. NETPERF_1 is the mode
 
 ### Upload Throughput
 
-![](https://github.com/projectbismark/projectbismark) <br>
+![](https://github.com/projectbismark/projectbismark/blob/master/archives/uploadtp.png) <br>
 Figure 2. Upload Throughput view<br>
 
 Upload Throughput is the rate at which content is transferred from your home to the Internet. While upload throughput is often less than download throughput for most types of residential Internet service, it is still important for users who frequently upload large photos, videos, or work documents. BISmark performs two slightly different measurements to measure upload throughput:
@@ -86,13 +86,13 @@ A small difference is expected between the two numbers. If the difference is lar
 
 **XML entry**
 
-A upload throughput measurements follows the same format as the download. The only differences is that the upload has a _netperf_ tool parameterizing with NETPERF_3 and NETPERF_4 for upload single thread and multi-thread respectively, as well as direction set to up.
+A upload throughput measurements follows the same format as the download. The only differences is that the upload has a _netperf_ tool parameterizing with NETPERF_3 and NETPERF_4 for upload single thread and multi-thread respectively, as well as direction set to "up".
 
 `<measurement param="BITRATE" tool="NETPERF_3" srcip="XX.XX.XX.XX" dstip="XX.XX.XX.XX" timestamp="1409703590" avg="6783.600000" std="0" min="6783.600000" max="6783.600000" med="13565.300000" iqr="0" direction="up" />`
 
 ### Round Trip Latency
 
-![](https://github.com/projectbismark/projectbismark) <br>
+![](https://github.com/projectbismark/projectbismark/blob/master/archives/roundtriptime1.png) <br>
 Figure 3. Round Trip Latency view<br>
 
 Round Trip Latency is the amount of time it takes for a message from your home to reach a particular server on the Internet and then return to your home. In general, lower latency is better, and low latency is especially important for Internet telephone (VoIP) and video calls, gaming, and video streaming. High latency also affects the performance of most web traffic. 
@@ -101,13 +101,13 @@ Latency increases with geographical distance, which means that latencies between
 
 **XML entry**
 
-The _fping_ is used for round-trip time latency measurements. The xml entry expresses the ICMP round-trip times from router to key MLab servers located on different continents  <br>
+The _fping_ is used for round-trip time latency measurements. The xml entry expresses the ICMP round-trip times for router to key MLab servers communication. Servers are located on different continents.  <br>
 
 `<measurement param="RTT" tool="FPING" srcip="XX.XX.XX.XX" dstip="XX.XX.XX.XX" timestamp="1412644339" avg="144.600000" std="17.037214" min="127.000000" max="182.000000" med="143.000000" iqr="20.750000"  />`
 
 ### Last Mile Latency
 
-![](https://github.com/projectbismark/projectbismark) <br>
+![](https://github.com/projectbismark/projectbismark/blob/master/archives/lastmilelatency1.png) <br>
 Figure 4. Last Mile Latency view <br>
 
 Last Mile Latency is the amount of time it takes for a message from your home to reach your Internet service provider's (ISP's) network and then return to your home. As this delay is usually introduced by the length of cable and other equipment between your home and your ISP, it is often called the last mile latency. 
@@ -122,8 +122,16 @@ Last mile latency uses the standard _ping_ tool for measuring the latency of com
 
 ### Shape Rate
 
+![](https://raw.githubusercontent.com/projectbismark/projectbismark/master/archives/shapeprobe1.png) <br>
+
+Figure 5. Shape Rate view<br>
 Shape rate measurements or rate limit detection are taken by the ShapeProbe tool. It actively generates general UDP data in order to detect traffic degradation by ISPs. For both upload and download ShapeProbe shows the expected internet link capacity and the estimated link degradation in Mbits/sec.
 
+**XML entry**
 
-![](https://github.com/projectbismark/projectbismark) <br>
-Figure 5. Shape Rate view<br>
+The shapeprobe measurements provide 4 xml entries. Two for estimated link capacity, both upload and download. Other two for estimated throughput degradation detection. The traffic is based on random content payloads over UDP.
+
+`<measurement param=CAPACITY tool=SP srcip=XX.XX.XX.XX dstip=XX.XX.XX.XX timestamp=1409703536 avg=2880 std=0 min=2880 max=2880 med=2880 iqr=0 direction="up" />` <br>
+`<measurement param=CAPACITY tool=SP srcip=XX.XX.XX.XX dstip=XX.XX.XX.XX timestamp=1409703536 avg=14901 std=0 min=14901 max=14901 med=14901 iqr=0 direction="dw" />` <br>
+`<measurement param=SHAPERATE tool=SP srcip=XX.XX.XX.XX dstip=XX.XX.XX.XX timestamp=1409703536 avg=0 std=0 min=0 max=0 med=0 iqr=0 direction="up" />` <br>
+`<measurement param=SHAPERATE tool=SP srcip=XX.XX.XX.XX dstip=XX.XX.XX.XX timestamp=1409703536 avg=0 std=0 min=0 max=0 med=0 iqr=0 direction="dw" />` <br>
