@@ -8,5 +8,6 @@
 * BISmark known issues: http://projectbismark.net/participant/known_issues/
 * BISmark privacy statement: http://projectbismark.net/participant/privacy/
 * BISmark router FAQs: [[Router FAQs]]
+* BISmark Active Measurements Dataset Description: https://github.com/projectbismark/projectbismark/wiki/BISmark-Active-Dataset-Description
 * uCap FAQs: [[uCap FAQs]]
 * [[Testing new experiments]]
