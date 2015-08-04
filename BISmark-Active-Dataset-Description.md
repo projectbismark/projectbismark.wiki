@@ -7,7 +7,7 @@ BISMark active measurements are a set of automated commands periodically execute
 * Last Mile Latency
 * Shape Rate
 * Under Load
-* Show All
+* Traceroute
 
 Standard linux commands such as **ping**, **fping**, **paris-traceroute**, **netperf**, **ditg** and **shaperprobe** generate compressed xml data available for public download from our [dataset repository](http://uploads.projectbismark.net).
 The dataset feeds the [BISMark Network Dashboard](http://www.networkdashboard.org/) displaying histograms per device, ISP, or country. Most of the measurements are taken against the MLab servers. A typical day of BISmark active measurements will run approximately 144 times a day (once every 10 minutes) generating the following number of xml lines per tool:
