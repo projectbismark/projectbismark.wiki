@@ -1,6 +1,6 @@
 # BISmark Dataset - Active Measurements
 
-BISMark active measurements are a set of automated commands periodically executed by BISmark routers to generate network performance statistics, currently, for the following type of measurements:
+BISmark active measurements are a set of automated commands periodically executed by BISmark routers to generate network performance statistics, currently, for the following type of measurements:
 * Download Throughput
 * Upload Throughput
 * Round Trip Latency
@@ -10,7 +10,7 @@ BISMark active measurements are a set of automated commands periodically execute
 * Traceroute
 
 Standard linux commands such as **ping**, **fping**, **paris-traceroute**, **netperf**, **ditg** and **shaperprobe** generate compressed xml data available for public download from our [dataset repository](http://uploads.projectbismark.net).
-The dataset feeds the [BISMark Network Dashboard](http://www.networkdashboard.org/) displaying histograms per device, ISP, or country. Most of the measurements are taken against the MLab servers. A typical day of BISmark active measurements will run approximately 144 times a day (once every 10 minutes) generating the following number of xml lines per tool:
+The dataset feeds the [BISmark Network Dashboard](http://www.networkdashboard.org/) displaying histograms per device, ISP, or country. Most of the measurements are taken against the MLab servers. A typical day of BISmark active measurements will run approximately 144 times a day (once every 10 minutes) generating the following number of xml lines per tool:
 
 > 378 DITG,
 > 2341 FPING,
